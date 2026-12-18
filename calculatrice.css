@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #43025f,#f7f4f8) ;
+    min-height: 100vh;
+}
+.calculatrice{
+    width: 90%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0 3px 8px;
+    max-width: 400px;
+}
+.mon-logo{
+    display: block;
+    width: 130px;
+    margin: 0 auto 10px;
+}
+#ecran{
+    width: 100%;
+    box-sizing: border-box;
+    height: 70px;
+    margin-bottom: 15px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 15px;
+    background-color: #5d0384 ;
+    color: white;
+    font-size: 30px;
+    text-align: right;
+}
+.touches{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+button{
+    background-color: #eef7f1;
+    color: #5d0384;
+    border-radius: 15px;
+    border: none;
+    height: 60px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover{
+    transform: translateY(-3px);
+     box-shadow:  rgba(0, 0, 0, 0.5) ;
+}
+button:active{
+    transform: scale(0.95);
+}
+.fn{
+    background-color: #5d0384;
+    color: white;
+}
+.op{
+    background-color: #d883fc;
+    color: white;
+}
+.cachet{
+    text-align: center;
+    color: rgb(98, 98, 98);
+    margin-top: 15px;
+    font-size: 12px;
+}
